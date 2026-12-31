@@ -13,7 +13,10 @@ var I18N = {
   "badge_price": "無料（広告つき）",
   "badge_noacct": "アカウント登録なし",
   "badge_os": "iOS 18以降のiPhone",
-  "soon": "App Storeで近日公開",
+  "alt_badge": "App Storeからダウンロード",
+  "alt_qr": "App StoreのページのQRコード",
+  "qr_label": "iPhoneで読み取る",
+  "foot_tm": "Apple、Appleのロゴ、iPhone、App Storeは、Apple Inc.の商標です。",
   "alt_map": "写真のピンでかざった日本",
   "alt_seasons": "春の桜とお祭り、夏の夜のちょうちん、秋の紅葉、冬の雪像",
   "alt_local": "群馬県の名産品の札",
@@ -115,7 +118,10 @@ var I18N = {
   "badge_price": "Free (with ads)",
   "badge_noacct": "No account needed",
   "badge_os": "iPhone with iOS 18 or later",
-  "soon": "Coming soon to the App Store",
+  "alt_badge": "Download on the App Store",
+  "alt_qr": "QR code for the App Store page",
+  "qr_label": "Scan with iPhone",
+  "foot_tm": "Apple, the Apple logo, iPhone and App Store are trademarks of Apple Inc.",
   "alt_map": "A tiny Japan decorated with photo pins",
   "alt_seasons": "Spring blossoms and a festival, summer lanterns, autumn leaves and winter snow sculptures",
   "alt_local": "Labels for local specialties in Gunma",
@@ -217,7 +223,10 @@ var I18N = {
   "badge_price": "Gratis (con anuncios)",
   "badge_noacct": "Sin registro",
   "badge_os": "iPhone con iOS 18 o posterior",
-  "soon": "Próximamente en el App Store",
+  "alt_badge": "Descárgalo en el App Store",
+  "alt_qr": "Código QR de la página del App Store",
+  "qr_label": "Escanea con tu iPhone",
+  "foot_tm": "Apple, el logotipo de Apple, iPhone y App Store son marcas comerciales de Apple Inc.",
   "alt_map": "Un pequeño Japón decorado con pines de fotos",
   "alt_seasons": "Cerezos y una fiesta en primavera, farolillos de verano, hojas de otoño y esculturas de nieve",
   "alt_local": "Etiquetas con productos típicos de Gunma",
@@ -315,6 +324,7 @@ var I18N = {
     document.documentElement.lang = l;
     a = document.querySelectorAll("[data-i18n]"); for (i = 0; i < a.length; i++) a[i].textContent = d[a[i].getAttribute("data-i18n")];
     a = document.querySelectorAll("[data-img]"); for (i = 0; i < a.length; i++) { n = "img/" + a[i].getAttribute("data-img") + "-" + l + ".jpg"; if (a[i].getAttribute("src") !== n) a[i].src = n; }
+    a = document.querySelectorAll("[data-badge]"); for (i = 0; i < a.length; i++) a[i].src = "img/appstore-badge-" + l + ".svg";
     a = document.querySelectorAll("[data-alt]"); for (i = 0; i < a.length; i++) a[i].alt = d[a[i].getAttribute("data-alt")];
     document.title = d[document.body.getAttribute("data-title")];
     document.querySelector('meta[name="description"]').content = d.hero_desc;
